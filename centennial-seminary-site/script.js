@@ -17,7 +17,6 @@ const weeks = [
   ["2026-11-23", "Nov 23-27", "Week 16", "Amos; Obadiah; Jonah", ["Lesson 149 - Amos 3; 7", "Lesson 151 - Jonah", "No school - Thanksgiving Break (Nov 25-27)"]],
   ["2026-11-30", "Nov 30-Dec 4", "Week 17", "Micah; Nahum; Habakkuk; Zephaniah", ["Lesson 152 - Micah", "Lesson 191 - Finding a Mentor", "Lesson 153 - Habakkuk", "Lesson 154 - Doctrinal Mastery Practice 10"]],
   ["2026-12-07", "Dec 7-11", "Week 18", "Haggai 1-2; Zechariah 1-4; 7-14", ["Lesson 195 - Overcoming Procrastination", "Lesson 160 - Assess Your Learning 10", "Lesson 155 - Haggai", "Lessons 156/157 - Zechariah 1-8 and Zechariah 7-14"]],
-  ["2026-12-14", "Dec 14-18", "Week 19", "Malachi", ["Lessons 158/159 - Malachi 3 and Malachi 4", "Lesson 187 - Developing Healthy Habits", "Finals"]],
 ].map(([start, dateRange, label, reading, lessons]) => ({ start, dateRange, label, reading, lessons }));
 
 const announcements = [
